@@ -1,0 +1,37 @@
+{
+  "models": [
+    {
+      "model": "Linear Regression",
+      "mae": 2.4146,
+      "rmse": 3.0388,
+      "spearman": 0.822
+    },
+    {
+      "model": "XGBoost (Tuned)",
+      "mae": 2.3749,
+      "rmse": 2.9446,
+      "spearman": 0.8245
+    },
+    {
+      "model": "Keras DNN",
+      "mae": 2.8483,
+      "rmse": 3.3772,
+      "spearman": 0.7894
+    },
+    {
+      "model": "Stacking Ensemble",
+      "mae": 2.3608,
+      "rmse": 2.9597,
+      "spearman": 0.8244
+    }
+  ],
+  "best_xgb_params": {
+    "learning_rate": 0.1,
+    "max_depth": 3,
+    "n_estimators": 100
+  },
+  "podium_hits": 24,
+  "podium_total": 33,
+  "podium_accuracy_pct": 72.7,
+  "test_races": 11
+}

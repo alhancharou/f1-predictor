@@ -1,0 +1,194 @@
+Season,Round,Circuit_Name,Abbreviation,TeamName,Grid,Position
+2025,18,Singapore Grand Prix,RUS,Mercedes,1.0,1.0
+2025,18,Singapore Grand Prix,VER,Red Bull Racing,2.0,2.0
+2025,18,Singapore Grand Prix,NOR,McLaren,5.0,3.0
+2025,18,Singapore Grand Prix,PIA,McLaren,3.0,4.0
+2025,18,Singapore Grand Prix,ANT,Mercedes,4.0,5.0
+2025,18,Singapore Grand Prix,LEC,Ferrari,7.0,6.0
+2025,18,Singapore Grand Prix,ALO,Aston Martin,10.0,7.0
+2025,18,Singapore Grand Prix,HAM,Ferrari,6.0,8.0
+2025,18,Singapore Grand Prix,BEA,Haas F1 Team,9.0,9.0
+2025,18,Singapore Grand Prix,SAI,Williams,18.0,10.0
+2025,18,Singapore Grand Prix,HAD,Racing Bulls,8.0,11.0
+2025,18,Singapore Grand Prix,TSU,Red Bull Racing,13.0,12.0
+2025,18,Singapore Grand Prix,STR,Aston Martin,15.0,13.0
+2025,18,Singapore Grand Prix,ALB,Williams,20.0,14.0
+2025,18,Singapore Grand Prix,LAW,Racing Bulls,12.0,15.0
+2025,18,Singapore Grand Prix,COL,Alpine,16.0,16.0
+2025,18,Singapore Grand Prix,BOR,Kick Sauber,14.0,17.0
+2025,18,Singapore Grand Prix,OCO,Haas F1 Team,17.0,18.0
+2025,18,Singapore Grand Prix,GAS,Alpine,19.0,19.0
+2025,18,Singapore Grand Prix,HUL,Kick Sauber,11.0,20.0
+2025,19,United States Grand Prix,VER,Red Bull Racing,1.0,1.0
+2025,19,United States Grand Prix,NOR,McLaren,2.0,2.0
+2025,19,United States Grand Prix,LEC,Ferrari,3.0,3.0
+2025,19,United States Grand Prix,HAM,Ferrari,5.0,4.0
+2025,19,United States Grand Prix,PIA,McLaren,6.0,5.0
+2025,19,United States Grand Prix,RUS,Mercedes,4.0,6.0
+2025,19,United States Grand Prix,TSU,Red Bull Racing,13.0,7.0
+2025,19,United States Grand Prix,HUL,Kick Sauber,11.0,8.0
+2025,19,United States Grand Prix,BEA,Haas F1 Team,8.0,9.0
+2025,19,United States Grand Prix,ALO,Aston Martin,10.0,10.0
+2025,19,United States Grand Prix,LAW,Racing Bulls,12.0,11.0
+2025,19,United States Grand Prix,STR,Aston Martin,19.0,12.0
+2025,19,United States Grand Prix,ANT,Mercedes,7.0,13.0
+2025,19,United States Grand Prix,ALB,Williams,18.0,14.0
+2025,19,United States Grand Prix,OCO,Haas F1 Team,17.0,15.0
+2025,19,United States Grand Prix,HAD,Racing Bulls,20.0,16.0
+2025,19,United States Grand Prix,COL,Alpine,15.0,17.0
+2025,19,United States Grand Prix,BOR,Kick Sauber,16.0,18.0
+2025,19,United States Grand Prix,GAS,Alpine,14.0,19.0
+2025,20,Mexico City Grand Prix,NOR,McLaren,1.0,1.0
+2025,20,Mexico City Grand Prix,LEC,Ferrari,2.0,2.0
+2025,20,Mexico City Grand Prix,VER,Red Bull Racing,5.0,3.0
+2025,20,Mexico City Grand Prix,BEA,Haas F1 Team,9.0,4.0
+2025,20,Mexico City Grand Prix,PIA,McLaren,7.0,5.0
+2025,20,Mexico City Grand Prix,ANT,Mercedes,6.0,6.0
+2025,20,Mexico City Grand Prix,RUS,Mercedes,4.0,7.0
+2025,20,Mexico City Grand Prix,HAM,Ferrari,3.0,8.0
+2025,20,Mexico City Grand Prix,OCO,Haas F1 Team,11.0,9.0
+2025,20,Mexico City Grand Prix,BOR,Kick Sauber,16.0,10.0
+2025,20,Mexico City Grand Prix,TSU,Red Bull Racing,10.0,11.0
+2025,20,Mexico City Grand Prix,ALB,Williams,17.0,12.0
+2025,20,Mexico City Grand Prix,HAD,Racing Bulls,8.0,13.0
+2025,20,Mexico City Grand Prix,STR,Aston Martin,19.0,14.0
+2025,20,Mexico City Grand Prix,GAS,Alpine,18.0,15.0
+2025,20,Mexico City Grand Prix,COL,Alpine,20.0,16.0
+2025,21,São Paulo Grand Prix,NOR,McLaren,1.0,1.0
+2025,21,São Paulo Grand Prix,ANT,Mercedes,2.0,2.0
+2025,21,São Paulo Grand Prix,VER,Red Bull Racing,19.0,3.0
+2025,21,São Paulo Grand Prix,RUS,Mercedes,6.0,4.0
+2025,21,São Paulo Grand Prix,PIA,McLaren,4.0,5.0
+2025,21,São Paulo Grand Prix,BEA,Haas F1 Team,8.0,6.0
+2025,21,São Paulo Grand Prix,LAW,Racing Bulls,7.0,7.0
+2025,21,São Paulo Grand Prix,HAD,Racing Bulls,5.0,8.0
+2025,21,São Paulo Grand Prix,HUL,Kick Sauber,10.0,9.0
+2025,21,São Paulo Grand Prix,GAS,Alpine,9.0,10.0
+2025,21,São Paulo Grand Prix,ALB,Williams,12.0,11.0
+2025,21,São Paulo Grand Prix,OCO,Haas F1 Team,20.0,12.0
+2025,21,São Paulo Grand Prix,SAI,Williams,15.0,13.0
+2025,21,São Paulo Grand Prix,ALO,Aston Martin,11.0,14.0
+2025,21,São Paulo Grand Prix,COL,Alpine,16.0,15.0
+2025,21,São Paulo Grand Prix,STR,Aston Martin,14.0,16.0
+2025,21,São Paulo Grand Prix,TSU,Red Bull Racing,17.0,17.0
+2025,22,Las Vegas Grand Prix,VER,Red Bull Racing,2.0,1.0
+2025,22,Las Vegas Grand Prix,RUS,Mercedes,4.0,2.0
+2025,22,Las Vegas Grand Prix,ANT,Mercedes,17.0,3.0
+2025,22,Las Vegas Grand Prix,LEC,Ferrari,9.0,4.0
+2025,22,Las Vegas Grand Prix,SAI,Williams,3.0,5.0
+2025,22,Las Vegas Grand Prix,HAD,Racing Bulls,8.0,6.0
+2025,22,Las Vegas Grand Prix,HUL,Kick Sauber,11.0,7.0
+2025,22,Las Vegas Grand Prix,HAM,Ferrari,19.0,8.0
+2025,22,Las Vegas Grand Prix,OCO,Haas F1 Team,13.0,9.0
+2025,22,Las Vegas Grand Prix,BEA,Haas F1 Team,14.0,10.0
+2025,22,Las Vegas Grand Prix,ALO,Aston Martin,7.0,11.0
+2025,22,Las Vegas Grand Prix,TSU,Red Bull Racing,20.0,12.0
+2025,22,Las Vegas Grand Prix,GAS,Alpine,10.0,13.0
+2025,22,Las Vegas Grand Prix,LAW,Racing Bulls,6.0,14.0
+2025,22,Las Vegas Grand Prix,COL,Alpine,15.0,15.0
+2025,23,Qatar Grand Prix,VER,Red Bull Racing,3.0,1.0
+2025,23,Qatar Grand Prix,PIA,McLaren,1.0,2.0
+2025,23,Qatar Grand Prix,SAI,Williams,7.0,3.0
+2025,23,Qatar Grand Prix,NOR,McLaren,2.0,4.0
+2025,23,Qatar Grand Prix,ANT,Mercedes,5.0,5.0
+2025,23,Qatar Grand Prix,RUS,Mercedes,4.0,6.0
+2025,23,Qatar Grand Prix,ALO,Aston Martin,8.0,7.0
+2025,23,Qatar Grand Prix,LEC,Ferrari,10.0,8.0
+2025,23,Qatar Grand Prix,LAW,Racing Bulls,12.0,9.0
+2025,23,Qatar Grand Prix,TSU,Red Bull Racing,15.0,10.0
+2025,23,Qatar Grand Prix,ALB,Williams,14.0,11.0
+2025,23,Qatar Grand Prix,HAM,Ferrari,17.0,12.0
+2025,23,Qatar Grand Prix,BOR,Kick Sauber,19.0,13.0
+2025,23,Qatar Grand Prix,COL,Alpine,20.0,14.0
+2025,23,Qatar Grand Prix,OCO,Haas F1 Team,16.0,15.0
+2025,23,Qatar Grand Prix,GAS,Alpine,9.0,16.0
+2025,24,Abu Dhabi Grand Prix,VER,Red Bull Racing,1.0,1.0
+2025,24,Abu Dhabi Grand Prix,PIA,McLaren,3.0,2.0
+2025,24,Abu Dhabi Grand Prix,NOR,McLaren,2.0,3.0
+2025,24,Abu Dhabi Grand Prix,LEC,Ferrari,5.0,4.0
+2025,24,Abu Dhabi Grand Prix,RUS,Mercedes,4.0,5.0
+2025,24,Abu Dhabi Grand Prix,ALO,Aston Martin,6.0,6.0
+2025,24,Abu Dhabi Grand Prix,OCO,Haas F1 Team,8.0,7.0
+2025,24,Abu Dhabi Grand Prix,HAM,Ferrari,16.0,8.0
+2025,24,Abu Dhabi Grand Prix,HUL,Kick Sauber,18.0,9.0
+2025,24,Abu Dhabi Grand Prix,STR,Aston Martin,15.0,10.0
+2025,24,Abu Dhabi Grand Prix,BOR,Kick Sauber,7.0,11.0
+2025,24,Abu Dhabi Grand Prix,BEA,Haas F1 Team,11.0,12.0
+2025,24,Abu Dhabi Grand Prix,SAI,Williams,12.0,13.0
+2025,24,Abu Dhabi Grand Prix,TSU,Red Bull Racing,10.0,14.0
+2025,24,Abu Dhabi Grand Prix,ANT,Mercedes,14.0,15.0
+2025,24,Abu Dhabi Grand Prix,ALB,Williams,17.0,16.0
+2025,24,Abu Dhabi Grand Prix,HAD,Racing Bulls,9.0,17.0
+2025,24,Abu Dhabi Grand Prix,LAW,Racing Bulls,13.0,18.0
+2025,24,Abu Dhabi Grand Prix,GAS,Alpine,19.0,19.0
+2025,24,Abu Dhabi Grand Prix,COL,Alpine,20.0,20.0
+2026,1,Australian Grand Prix,RUS,Mercedes,1.0,1.0
+2026,1,Australian Grand Prix,ANT,Mercedes,2.0,2.0
+2026,1,Australian Grand Prix,LEC,Ferrari,4.0,3.0
+2026,1,Australian Grand Prix,HAM,Ferrari,7.0,4.0
+2026,1,Australian Grand Prix,NOR,McLaren,6.0,5.0
+2026,1,Australian Grand Prix,VER,Red Bull Racing,20.0,6.0
+2026,1,Australian Grand Prix,BEA,Haas F1 Team,12.0,7.0
+2026,1,Australian Grand Prix,LIN,Racing Bulls,9.0,8.0
+2026,1,Australian Grand Prix,BOR,Audi,10.0,9.0
+2026,1,Australian Grand Prix,GAS,Alpine,14.0,10.0
+2026,1,Australian Grand Prix,OCO,Haas F1 Team,13.0,11.0
+2026,1,Australian Grand Prix,ALB,Williams,15.0,12.0
+2026,1,Australian Grand Prix,LAW,Racing Bulls,8.0,13.0
+2026,1,Australian Grand Prix,COL,Alpine,16.0,14.0
+2026,1,Australian Grand Prix,SAI,Williams,21.0,15.0
+2026,1,Australian Grand Prix,PER,Cadillac,18.0,16.0
+2026,1,Australian Grand Prix,STR,Aston Martin,22.0,17.0
+2026,2,Chinese Grand Prix,ANT,Mercedes,1.0,1.0
+2026,2,Chinese Grand Prix,RUS,Mercedes,2.0,2.0
+2026,2,Chinese Grand Prix,HAM,Ferrari,3.0,3.0
+2026,2,Chinese Grand Prix,LEC,Ferrari,4.0,4.0
+2026,2,Chinese Grand Prix,BEA,Haas F1 Team,10.0,5.0
+2026,2,Chinese Grand Prix,GAS,Alpine,7.0,6.0
+2026,2,Chinese Grand Prix,LAW,Racing Bulls,14.0,7.0
+2026,2,Chinese Grand Prix,HAD,Red Bull Racing,9.0,8.0
+2026,2,Chinese Grand Prix,SAI,Williams,17.0,9.0
+2026,2,Chinese Grand Prix,COL,Alpine,12.0,10.0
+2026,2,Chinese Grand Prix,HUL,Audi,11.0,11.0
+2026,2,Chinese Grand Prix,LIN,Racing Bulls,15.0,12.0
+2026,2,Chinese Grand Prix,BOT,Cadillac,19.0,13.0
+2026,2,Chinese Grand Prix,OCO,Haas F1 Team,13.0,14.0
+2026,2,Chinese Grand Prix,PER,Cadillac,21.0,15.0
+2026,3,Japanese Grand Prix,ANT,Mercedes,1.0,1.0
+2026,3,Japanese Grand Prix,PIA,McLaren,3.0,2.0
+2026,3,Japanese Grand Prix,LEC,Ferrari,4.0,3.0
+2026,3,Japanese Grand Prix,RUS,Mercedes,2.0,4.0
+2026,3,Japanese Grand Prix,NOR,McLaren,5.0,5.0
+2026,3,Japanese Grand Prix,HAM,Ferrari,6.0,6.0
+2026,3,Japanese Grand Prix,GAS,Alpine,7.0,7.0
+2026,3,Japanese Grand Prix,VER,Red Bull Racing,11.0,8.0
+2026,3,Japanese Grand Prix,LAW,Racing Bulls,14.0,9.0
+2026,3,Japanese Grand Prix,OCO,Haas F1 Team,12.0,10.0
+2026,3,Japanese Grand Prix,HUL,Audi,13.0,11.0
+2026,3,Japanese Grand Prix,HAD,Red Bull Racing,8.0,12.0
+2026,3,Japanese Grand Prix,BOR,Audi,9.0,13.0
+2026,3,Japanese Grand Prix,LIN,Racing Bulls,10.0,14.0
+2026,3,Japanese Grand Prix,SAI,Williams,16.0,15.0
+2026,3,Japanese Grand Prix,COL,Alpine,15.0,16.0
+2026,3,Japanese Grand Prix,PER,Cadillac,19.0,17.0
+2026,3,Japanese Grand Prix,ALO,Aston Martin,21.0,18.0
+2026,3,Japanese Grand Prix,BOT,Cadillac,20.0,19.0
+2026,3,Japanese Grand Prix,ALB,Williams,17.0,20.0
+2026,4,Miami Grand Prix,ANT,Mercedes,1.0,1.0
+2026,4,Miami Grand Prix,NOR,McLaren,4.0,2.0
+2026,4,Miami Grand Prix,PIA,McLaren,7.0,3.0
+2026,4,Miami Grand Prix,RUS,Mercedes,5.0,4.0
+2026,4,Miami Grand Prix,VER,Red Bull Racing,2.0,5.0
+2026,4,Miami Grand Prix,HAM,Ferrari,6.0,6.0
+2026,4,Miami Grand Prix,COL,Alpine,8.0,7.0
+2026,4,Miami Grand Prix,LEC,Ferrari,3.0,8.0
+2026,4,Miami Grand Prix,SAI,Williams,13.0,9.0
+2026,4,Miami Grand Prix,ALB,Williams,15.0,10.0
+2026,4,Miami Grand Prix,BEA,Haas F1 Team,12.0,11.0
+2026,4,Miami Grand Prix,BOR,Audi,21.0,12.0
+2026,4,Miami Grand Prix,OCO,Haas F1 Team,14.0,13.0
+2026,4,Miami Grand Prix,LIN,Racing Bulls,16.0,14.0
+2026,4,Miami Grand Prix,ALO,Aston Martin,17.0,15.0
+2026,4,Miami Grand Prix,PER,Cadillac,20.0,16.0
+2026,4,Miami Grand Prix,STR,Aston Martin,18.0,17.0
+2026,4,Miami Grand Prix,BOT,Cadillac,19.0,18.0

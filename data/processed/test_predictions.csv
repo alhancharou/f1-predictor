@@ -1,0 +1,194 @@
+Season,Round,Circuit_Name,Abbreviation,TeamName,Grid,Position,Predicted_Pos,Predicted_Rank
+2025,18,Singapore Grand Prix,RUS,Mercedes,1.0,1.0,3.03,2
+2025,18,Singapore Grand Prix,VER,Red Bull Racing,2.0,2.0,2.76,1
+2025,18,Singapore Grand Prix,NOR,McLaren,5.0,3.0,3.67,4
+2025,18,Singapore Grand Prix,PIA,McLaren,3.0,4.0,3.47,3
+2025,18,Singapore Grand Prix,ANT,Mercedes,4.0,5.0,4.83,5
+2025,18,Singapore Grand Prix,LEC,Ferrari,7.0,6.0,6.61,7
+2025,18,Singapore Grand Prix,ALO,Aston Martin,10.0,7.0,9.35,8
+2025,18,Singapore Grand Prix,HAM,Ferrari,6.0,8.0,6.35,6
+2025,18,Singapore Grand Prix,BEA,Haas F1 Team,9.0,9.0,9.66,10
+2025,18,Singapore Grand Prix,SAI,Williams,18.0,10.0,11.58,13
+2025,18,Singapore Grand Prix,HAD,Racing Bulls,8.0,11.0,9.51,9
+2025,18,Singapore Grand Prix,TSU,Red Bull Racing,13.0,12.0,10.87,11
+2025,18,Singapore Grand Prix,STR,Aston Martin,15.0,13.0,11.31,12
+2025,18,Singapore Grand Prix,ALB,Williams,20.0,14.0,14.82,20
+2025,18,Singapore Grand Prix,LAW,Racing Bulls,12.0,15.0,12.08,14
+2025,18,Singapore Grand Prix,COL,Alpine,16.0,16.0,13.93,17
+2025,18,Singapore Grand Prix,BOR,Kick Sauber,14.0,17.0,14.5,19
+2025,18,Singapore Grand Prix,OCO,Haas F1 Team,17.0,18.0,14.1,18
+2025,18,Singapore Grand Prix,GAS,Alpine,19.0,19.0,13.67,16
+2025,18,Singapore Grand Prix,HUL,Kick Sauber,11.0,20.0,13.3,15
+2025,19,United States Grand Prix,VER,Red Bull Racing,1.0,1.0,2.27,1
+2025,19,United States Grand Prix,NOR,McLaren,2.0,2.0,2.87,2
+2025,19,United States Grand Prix,LEC,Ferrari,3.0,3.0,4.28,4
+2025,19,United States Grand Prix,HAM,Ferrari,5.0,4.0,5.59,6
+2025,19,United States Grand Prix,PIA,McLaren,6.0,5.0,5.11,5
+2025,19,United States Grand Prix,RUS,Mercedes,4.0,6.0,4.03,3
+2025,19,United States Grand Prix,TSU,Red Bull Racing,13.0,7.0,10.98,10
+2025,19,United States Grand Prix,HUL,Kick Sauber,11.0,8.0,13.58,16
+2025,19,United States Grand Prix,BEA,Haas F1 Team,8.0,9.0,8.84,8
+2025,19,United States Grand Prix,ALO,Aston Martin,10.0,10.0,9.5,9
+2025,19,United States Grand Prix,LAW,Racing Bulls,12.0,11.0,11.91,12
+2025,19,United States Grand Prix,STR,Aston Martin,19.0,12.0,13.01,15
+2025,19,United States Grand Prix,ANT,Mercedes,7.0,13.0,7.85,7
+2025,19,United States Grand Prix,ALB,Williams,18.0,14.0,13.61,17
+2025,19,United States Grand Prix,OCO,Haas F1 Team,17.0,15.0,12.84,14
+2025,19,United States Grand Prix,HAD,Racing Bulls,20.0,16.0,14.27,18
+2025,19,United States Grand Prix,COL,Alpine,15.0,17.0,12.21,13
+2025,19,United States Grand Prix,BOR,Kick Sauber,16.0,18.0,16.54,19
+2025,19,United States Grand Prix,GAS,Alpine,14.0,19.0,11.76,11
+2025,20,Mexico City Grand Prix,NOR,McLaren,1.0,1.0,2.63,1
+2025,20,Mexico City Grand Prix,LEC,Ferrari,2.0,2.0,4.12,3
+2025,20,Mexico City Grand Prix,VER,Red Bull Racing,5.0,3.0,3.55,2
+2025,20,Mexico City Grand Prix,BEA,Haas F1 Team,9.0,4.0,9.69,9
+2025,20,Mexico City Grand Prix,PIA,McLaren,7.0,5.0,6.2,6
+2025,20,Mexico City Grand Prix,ANT,Mercedes,6.0,6.0,7.47,7
+2025,20,Mexico City Grand Prix,RUS,Mercedes,4.0,7.0,4.23,4
+2025,20,Mexico City Grand Prix,HAM,Ferrari,3.0,8.0,5.12,5
+2025,20,Mexico City Grand Prix,OCO,Haas F1 Team,11.0,9.0,10.9,11
+2025,20,Mexico City Grand Prix,BOR,Kick Sauber,16.0,10.0,14.51,16
+2025,20,Mexico City Grand Prix,TSU,Red Bull Racing,10.0,11.0,10.15,10
+2025,20,Mexico City Grand Prix,ALB,Williams,17.0,12.0,12.64,13
+2025,20,Mexico City Grand Prix,HAD,Racing Bulls,8.0,13.0,9.48,8
+2025,20,Mexico City Grand Prix,STR,Aston Martin,19.0,14.0,12.74,14
+2025,20,Mexico City Grand Prix,GAS,Alpine,18.0,15.0,12.63,12
+2025,20,Mexico City Grand Prix,COL,Alpine,20.0,16.0,13.74,15
+2025,21,São Paulo Grand Prix,NOR,McLaren,1.0,1.0,2.62,1
+2025,21,São Paulo Grand Prix,ANT,Mercedes,2.0,2.0,4.65,3
+2025,21,São Paulo Grand Prix,VER,Red Bull Racing,19.0,3.0,6.85,5
+2025,21,São Paulo Grand Prix,RUS,Mercedes,6.0,4.0,5.62,4
+2025,21,São Paulo Grand Prix,PIA,McLaren,4.0,5.0,3.65,2
+2025,21,São Paulo Grand Prix,BEA,Haas F1 Team,8.0,6.0,9.64,11
+2025,21,São Paulo Grand Prix,LAW,Racing Bulls,7.0,7.0,9.48,10
+2025,21,São Paulo Grand Prix,HAD,Racing Bulls,5.0,8.0,8.61,8
+2025,21,São Paulo Grand Prix,HUL,Kick Sauber,10.0,9.0,10.39,14
+2025,21,São Paulo Grand Prix,GAS,Alpine,9.0,10.0,8.36,7
+2025,21,São Paulo Grand Prix,ALB,Williams,12.0,11.0,10.63,15
+2025,21,São Paulo Grand Prix,OCO,Haas F1 Team,20.0,12.0,13.18,17
+2025,21,São Paulo Grand Prix,SAI,Williams,15.0,13.0,10.29,12
+2025,21,São Paulo Grand Prix,ALO,Aston Martin,11.0,14.0,7.42,6
+2025,21,São Paulo Grand Prix,COL,Alpine,16.0,15.0,10.83,16
+2025,21,São Paulo Grand Prix,STR,Aston Martin,14.0,16.0,9.42,9
+2025,21,São Paulo Grand Prix,TSU,Red Bull Racing,17.0,17.0,10.29,13
+2025,22,Las Vegas Grand Prix,VER,Red Bull Racing,2.0,1.0,2.76,1
+2025,22,Las Vegas Grand Prix,RUS,Mercedes,4.0,2.0,3.96,2
+2025,22,Las Vegas Grand Prix,ANT,Mercedes,17.0,3.0,8.19,6
+2025,22,Las Vegas Grand Prix,LEC,Ferrari,9.0,4.0,5.6,3
+2025,22,Las Vegas Grand Prix,SAI,Williams,3.0,5.0,7.36,5
+2025,22,Las Vegas Grand Prix,HAD,Racing Bulls,8.0,6.0,8.8,7
+2025,22,Las Vegas Grand Prix,HUL,Kick Sauber,11.0,7.0,11.46,13
+2025,22,Las Vegas Grand Prix,HAM,Ferrari,19.0,8.0,10.08,10
+2025,22,Las Vegas Grand Prix,OCO,Haas F1 Team,13.0,9.0,11.33,11
+2025,22,Las Vegas Grand Prix,BEA,Haas F1 Team,14.0,10.0,12.14,14
+2025,22,Las Vegas Grand Prix,ALO,Aston Martin,7.0,11.0,6.85,4
+2025,22,Las Vegas Grand Prix,TSU,Red Bull Racing,20.0,12.0,13.36,15
+2025,22,Las Vegas Grand Prix,GAS,Alpine,10.0,13.0,9.16,9
+2025,22,Las Vegas Grand Prix,LAW,Racing Bulls,6.0,14.0,8.83,8
+2025,22,Las Vegas Grand Prix,COL,Alpine,15.0,15.0,11.33,12
+2025,23,Qatar Grand Prix,VER,Red Bull Racing,3.0,1.0,3.29,3
+2025,23,Qatar Grand Prix,PIA,McLaren,1.0,2.0,3.07,1
+2025,23,Qatar Grand Prix,SAI,Williams,7.0,3.0,9.42,9
+2025,23,Qatar Grand Prix,NOR,McLaren,2.0,4.0,3.11,2
+2025,23,Qatar Grand Prix,ANT,Mercedes,5.0,5.0,5.96,5
+2025,23,Qatar Grand Prix,RUS,Mercedes,4.0,6.0,4.22,4
+2025,23,Qatar Grand Prix,ALO,Aston Martin,8.0,7.0,8.87,8
+2025,23,Qatar Grand Prix,LEC,Ferrari,10.0,8.0,6.61,6
+2025,23,Qatar Grand Prix,LAW,Racing Bulls,12.0,9.0,11.71,12
+2025,23,Qatar Grand Prix,TSU,Red Bull Racing,15.0,10.0,11.0,11
+2025,23,Qatar Grand Prix,ALB,Williams,14.0,11.0,12.56,13
+2025,23,Qatar Grand Prix,HAM,Ferrari,17.0,12.0,6.82,7
+2025,23,Qatar Grand Prix,BOR,Kick Sauber,19.0,13.0,14.73,16
+2025,23,Qatar Grand Prix,COL,Alpine,20.0,14.0,13.74,15
+2025,23,Qatar Grand Prix,OCO,Haas F1 Team,16.0,15.0,13.09,14
+2025,23,Qatar Grand Prix,GAS,Alpine,9.0,16.0,9.45,10
+2025,24,Abu Dhabi Grand Prix,VER,Red Bull Racing,1.0,1.0,2.27,1
+2025,24,Abu Dhabi Grand Prix,PIA,McLaren,3.0,2.0,3.53,3
+2025,24,Abu Dhabi Grand Prix,NOR,McLaren,2.0,3.0,2.93,2
+2025,24,Abu Dhabi Grand Prix,LEC,Ferrari,5.0,4.0,5.0,5
+2025,24,Abu Dhabi Grand Prix,RUS,Mercedes,4.0,5.0,4.04,4
+2025,24,Abu Dhabi Grand Prix,ALO,Aston Martin,6.0,6.0,8.04,7
+2025,24,Abu Dhabi Grand Prix,OCO,Haas F1 Team,8.0,7.0,10.4,11
+2025,24,Abu Dhabi Grand Prix,HAM,Ferrari,16.0,8.0,7.24,6
+2025,24,Abu Dhabi Grand Prix,HUL,Kick Sauber,18.0,9.0,16.79,20
+2025,24,Abu Dhabi Grand Prix,STR,Aston Martin,15.0,10.0,12.21,15
+2025,24,Abu Dhabi Grand Prix,BOR,Kick Sauber,7.0,11.0,12.39,16
+2025,24,Abu Dhabi Grand Prix,BEA,Haas F1 Team,11.0,12.0,12.14,14
+2025,24,Abu Dhabi Grand Prix,SAI,Williams,12.0,13.0,10.45,12
+2025,24,Abu Dhabi Grand Prix,TSU,Red Bull Racing,10.0,14.0,10.25,10
+2025,24,Abu Dhabi Grand Prix,ANT,Mercedes,14.0,15.0,8.62,8
+2025,24,Abu Dhabi Grand Prix,ALB,Williams,17.0,16.0,14.44,17
+2025,24,Abu Dhabi Grand Prix,HAD,Racing Bulls,9.0,17.0,9.67,9
+2025,24,Abu Dhabi Grand Prix,LAW,Racing Bulls,13.0,18.0,12.09,13
+2025,24,Abu Dhabi Grand Prix,GAS,Alpine,19.0,19.0,15.04,18
+2025,24,Abu Dhabi Grand Prix,COL,Alpine,20.0,20.0,16.05,19
+2026,1,Australian Grand Prix,RUS,Mercedes,1.0,1.0,1.66,1
+2026,1,Australian Grand Prix,ANT,Mercedes,2.0,2.0,2.42,2
+2026,1,Australian Grand Prix,LEC,Ferrari,4.0,3.0,3.72,4
+2026,1,Australian Grand Prix,HAM,Ferrari,7.0,4.0,5.76,5
+2026,1,Australian Grand Prix,NOR,McLaren,6.0,5.0,3.69,3
+2026,1,Australian Grand Prix,VER,Red Bull Racing,20.0,6.0,7.08,6
+2026,1,Australian Grand Prix,BEA,Haas F1 Team,12.0,7.0,9.4,11
+2026,1,Australian Grand Prix,LIN,Racing Bulls,9.0,8.0,7.14,7
+2026,1,Australian Grand Prix,BOR,Audi,10.0,9.0,13.14,17
+2026,1,Australian Grand Prix,GAS,Alpine,14.0,10.0,10.49,14
+2026,1,Australian Grand Prix,OCO,Haas F1 Team,13.0,11.0,9.99,12
+2026,1,Australian Grand Prix,ALB,Williams,15.0,12.0,9.19,10
+2026,1,Australian Grand Prix,LAW,Racing Bulls,8.0,13.0,7.71,8
+2026,1,Australian Grand Prix,COL,Alpine,16.0,14.0,10.09,13
+2026,1,Australian Grand Prix,SAI,Williams,21.0,15.0,9.08,9
+2026,1,Australian Grand Prix,PER,Cadillac,18.0,16.0,12.21,16
+2026,1,Australian Grand Prix,STR,Aston Martin,22.0,17.0,11.86,15
+2026,2,Chinese Grand Prix,ANT,Mercedes,1.0,1.0,3.08,2
+2026,2,Chinese Grand Prix,RUS,Mercedes,2.0,2.0,2.92,1
+2026,2,Chinese Grand Prix,HAM,Ferrari,3.0,3.0,4.15,4
+2026,2,Chinese Grand Prix,LEC,Ferrari,4.0,4.0,3.1,3
+2026,2,Chinese Grand Prix,BEA,Haas F1 Team,10.0,5.0,9.51,7
+2026,2,Chinese Grand Prix,GAS,Alpine,7.0,6.0,6.48,5
+2026,2,Chinese Grand Prix,LAW,Racing Bulls,14.0,7.0,11.47,12
+2026,2,Chinese Grand Prix,HAD,Red Bull Racing,9.0,8.0,7.66,6
+2026,2,Chinese Grand Prix,SAI,Williams,17.0,9.0,10.13,10
+2026,2,Chinese Grand Prix,COL,Alpine,12.0,10.0,9.57,8
+2026,2,Chinese Grand Prix,HUL,Audi,11.0,11.0,11.83,13
+2026,2,Chinese Grand Prix,LIN,Racing Bulls,15.0,12.0,11.02,11
+2026,2,Chinese Grand Prix,BOT,Cadillac,19.0,13.0,13.68,14
+2026,2,Chinese Grand Prix,OCO,Haas F1 Team,13.0,14.0,10.11,9
+2026,2,Chinese Grand Prix,PER,Cadillac,21.0,15.0,16.93,15
+2026,3,Japanese Grand Prix,ANT,Mercedes,1.0,1.0,3.62,3
+2026,3,Japanese Grand Prix,PIA,McLaren,3.0,2.0,3.52,2
+2026,3,Japanese Grand Prix,LEC,Ferrari,4.0,3.0,4.27,5
+2026,3,Japanese Grand Prix,RUS,Mercedes,2.0,4.0,3.34,1
+2026,3,Japanese Grand Prix,NOR,McLaren,5.0,5.0,3.72,4
+2026,3,Japanese Grand Prix,HAM,Ferrari,6.0,6.0,6.35,7
+2026,3,Japanese Grand Prix,GAS,Alpine,7.0,7.0,9.97,10
+2026,3,Japanese Grand Prix,VER,Red Bull Racing,11.0,8.0,4.9,6
+2026,3,Japanese Grand Prix,LAW,Racing Bulls,14.0,9.0,13.05,14
+2026,3,Japanese Grand Prix,OCO,Haas F1 Team,12.0,10.0,11.77,11
+2026,3,Japanese Grand Prix,HUL,Audi,13.0,11.0,13.76,15
+2026,3,Japanese Grand Prix,HAD,Red Bull Racing,8.0,12.0,7.76,8
+2026,3,Japanese Grand Prix,BOR,Audi,9.0,13.0,13.98,16
+2026,3,Japanese Grand Prix,LIN,Racing Bulls,10.0,14.0,8.38,9
+2026,3,Japanese Grand Prix,SAI,Williams,16.0,15.0,12.48,13
+2026,3,Japanese Grand Prix,COL,Alpine,15.0,16.0,12.24,12
+2026,3,Japanese Grand Prix,PER,Cadillac,19.0,17.0,16.19,19
+2026,3,Japanese Grand Prix,ALO,Aston Martin,21.0,18.0,15.63,18
+2026,3,Japanese Grand Prix,BOT,Cadillac,20.0,19.0,18.33,20
+2026,3,Japanese Grand Prix,ALB,Williams,17.0,20.0,14.56,17
+2026,4,Miami Grand Prix,ANT,Mercedes,1.0,1.0,3.6,3
+2026,4,Miami Grand Prix,NOR,McLaren,4.0,2.0,2.36,1
+2026,4,Miami Grand Prix,PIA,McLaren,7.0,3.0,5.92,6
+2026,4,Miami Grand Prix,RUS,Mercedes,5.0,4.0,4.06,4
+2026,4,Miami Grand Prix,VER,Red Bull Racing,2.0,5.0,2.63,2
+2026,4,Miami Grand Prix,HAM,Ferrari,6.0,6.0,6.15,7
+2026,4,Miami Grand Prix,COL,Alpine,8.0,7.0,10.09,8
+2026,4,Miami Grand Prix,LEC,Ferrari,3.0,8.0,4.07,5
+2026,4,Miami Grand Prix,SAI,Williams,13.0,9.0,10.78,9
+2026,4,Miami Grand Prix,ALB,Williams,15.0,10.0,13.07,12
+2026,4,Miami Grand Prix,BEA,Haas F1 Team,12.0,11.0,11.63,10
+2026,4,Miami Grand Prix,BOR,Audi,21.0,12.0,16.8,17
+2026,4,Miami Grand Prix,OCO,Haas F1 Team,14.0,13.0,12.99,11
+2026,4,Miami Grand Prix,LIN,Racing Bulls,16.0,14.0,13.23,13
+2026,4,Miami Grand Prix,ALO,Aston Martin,17.0,15.0,13.56,14
+2026,4,Miami Grand Prix,PER,Cadillac,20.0,16.0,18.23,18
+2026,4,Miami Grand Prix,STR,Aston Martin,18.0,17.0,15.35,15
+2026,4,Miami Grand Prix,BOT,Cadillac,19.0,18.0,16.28,16
