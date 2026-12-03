@@ -26,17 +26,20 @@ def plot_model_comparison(metrics_data: dict) -> None:
     df = pd.DataFrame(metrics_data["models"])
     palette = ["#9e9e9e", "#2e7d32", "#1565c0", "#c62828"]
 
+    y_min = max(0.0, round(df["mae"].min() - 0.35, 1))
+    y_max = round(df["mae"].max() + 0.18, 2)
+
     plt.figure(figsize=(9, 5))
     ax = sns.barplot(data=df, x="model", y="mae", hue="model", palette=palette, legend=False)
     ax.set_title("Test Set MAE Comparison (Chronological Split: 2025–2026)", fontsize=14, fontweight="bold", pad=12)
     ax.set_xlabel("")
     ax.set_ylabel("Mean Absolute Error (Positions)", fontsize=11)
-    ax.set_ylim(2.0, max(df["mae"]) + 0.25)
+    ax.set_ylim(y_min, y_max)
 
     for patch, val in zip(ax.patches, df["mae"]):
         ax.text(
             patch.get_x() + patch.get_width() / 2,
-            val + 0.025,
+            val + 0.015,
             f"{val:.2f}",
             ha="center",
             va="bottom",
@@ -68,7 +71,7 @@ def plot_feature_importance(fi_df: pd.DataFrame) -> None:
     plt.close()
 
 
-def plot_verstappen_case_study(preds_df: pd.DataFrame) -> None:
+def plot_verstappen_case_study(preds_df: pd.DataFrame, best_model: str) -> None:
     ver = preds_df[preds_df["Abbreviation"] == "VER"].sort_values(["Season", "Round"]).copy()
     ver["Race_Label"] = ver.apply(lambda r: f"{str(int(r['Season']))[-2:]}-R{int(r['Round'])}", axis=1)
 
@@ -77,7 +80,7 @@ def plot_verstappen_case_study(preds_df: pd.DataFrame) -> None:
 
     fig, ax = plt.subplots(figsize=(12, 5))
     ax.bar(x - width / 2, ver["Position"], width, label="Actual Finish", color="#1f77b4")
-    ax.bar(x + width / 2, ver["Predicted_Rank"], width, label="Predicted Rank (Stacking)", color="#ff7f0e")
+    ax.bar(x + width / 2, ver["Predicted_Rank"], width, label=f"Predicted Rank ({best_model})", color="#ff7f0e")
 
     ax.set_title("Concept Drift Case Study: Max Verstappen (End of 2025 vs. 2026 Regulations)", fontsize=14, fontweight="bold", pad=12)
     ax.set_ylabel("Finishing Position (Lower = Better)", fontsize=11)
@@ -106,8 +109,8 @@ def main() -> None:
 
     plot_model_comparison(metrics_data)
     plot_feature_importance(fi_df)
-    plot_verstappen_case_study(preds_df)
-    print(f"Saved 3 charts to {ASSETS_DIR}/")
+    plot_verstappen_case_study(preds_df, metrics_data["best_model"])
+    print(f"Saved 3 charts to {ASSETS_DIR}/ (primary model: {metrics_data['best_model']})")
 
 
 if __name__ == "__main__":

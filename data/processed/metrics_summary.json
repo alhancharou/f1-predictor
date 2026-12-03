@@ -1,37 +1,52 @@
 {
+  "best_model": "XGBoost (Tuned)",
   "models": [
     {
       "model": "Linear Regression",
-      "mae": 2.4146,
-      "rmse": 3.0388,
-      "spearman": 0.822
+      "val_mae": 2.5547,
+      "mae": 2.2767,
+      "rmse": 2.8409,
+      "spearman": 0.834,
+      "podium_hits": 22,
+      "podium_total": 33,
+      "podium_accuracy_pct": 66.7
     },
     {
       "model": "XGBoost (Tuned)",
-      "mae": 2.3749,
-      "rmse": 2.9446,
-      "spearman": 0.8245
+      "val_mae": 2.5442,
+      "mae": 2.2509,
+      "rmse": 2.866,
+      "spearman": 0.8318,
+      "podium_hits": 22,
+      "podium_total": 33,
+      "podium_accuracy_pct": 66.7
     },
     {
       "model": "Keras DNN",
-      "mae": 2.8483,
-      "rmse": 3.3772,
-      "spearman": 0.7894
+      "val_mae": 2.6015,
+      "mae": 2.3717,
+      "rmse": 3.0001,
+      "spearman": 0.8209,
+      "podium_hits": 22,
+      "podium_total": 33,
+      "podium_accuracy_pct": 66.7
     },
     {
       "model": "Stacking Ensemble",
-      "mae": 2.3608,
-      "rmse": 2.9597,
-      "spearman": 0.8244
+      "val_mae": null,
+      "mae": 2.2872,
+      "rmse": 2.8808,
+      "spearman": 0.8303,
+      "podium_hits": 22,
+      "podium_total": 33,
+      "podium_accuracy_pct": 66.7
     }
   ],
   "best_xgb_params": {
-    "learning_rate": 0.1,
+    "learning_rate": 0.05,
     "max_depth": 3,
     "n_estimators": 100
   },
-  "podium_hits": 24,
-  "podium_total": 33,
-  "podium_accuracy_pct": 72.7,
+  "cv_strategy": "4-fold expanding-window race-level TimeSeriesSplit",
   "test_races": 11
 }
