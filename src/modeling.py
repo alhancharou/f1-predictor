@@ -186,9 +186,13 @@ def main() -> None:
     )
     print("(*fit on validation split)")
 
-    best_entry = min(metrics, key=lambda m: m["mae"])
+    selectable = [m for m in metrics if m["val_mae"] is not None]
+    best_entry = min(selectable, key=lambda m: m["val_mae"])
     best_model_name = best_entry["model"]
-    print(f"\nBest model by Test MAE: {best_model_name} (MAE: {best_entry['mae']:.2f})")
+    print(
+        f"\nSelected primary model by Val MAE: {best_model_name} "
+        f"(Val MAE: {best_entry['val_mae']:.2f}, Test MAE: {best_entry['mae']:.2f})"
+    )
     print(f"Best XGBoost params: {xgb_grid.best_params_}")
 
     # Feature importance from Tuned XGBoost
