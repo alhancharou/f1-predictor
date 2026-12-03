@@ -3,7 +3,7 @@
   "models": [
     {
       "model": "Linear Regression",
-      "val_mae": 2.5547,
+      "val_mae": 2.554717847912625,
       "mae": 2.2767,
       "rmse": 2.8409,
       "spearman": 0.834,
@@ -13,7 +13,7 @@
     },
     {
       "model": "XGBoost (Tuned)",
-      "val_mae": 2.5442,
+      "val_mae": 2.544243760330161,
       "mae": 2.2509,
       "rmse": 2.866,
       "spearman": 0.8318,
@@ -23,7 +23,7 @@
     },
     {
       "model": "Keras DNN",
-      "val_mae": 2.6015,
+      "val_mae": 2.6014722100238212,
       "mae": 2.3717,
       "rmse": 3.0001,
       "spearman": 0.8209,

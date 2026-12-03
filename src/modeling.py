@@ -102,7 +102,7 @@ def evaluate_model(
     )
     return {
         "model": name,
-        "val_mae": round(val_mae, 4) if val_mae is not None else None,
+        "val_mae": float(val_mae) if val_mae is not None else None,
         "mae": round(mae, 4),
         "rmse": round(rmse, 4),
         "spearman": round(spearman, 4),
@@ -205,7 +205,7 @@ def main() -> None:
     print(fi_df.head(5).to_string(index=False, float_format="%.1f%%"))
 
     # Save per-race predictions of the winning model for downstream reporting and plots
-    raw_test["Predicted_Pos"] = np.round(test_preds[best_model_name], 2)
+    raw_test["Predicted_Pos"] = test_preds[best_model_name]
     raw_test["Predicted_Rank"] = (
         raw_test.groupby(["Season", "Round"])["Predicted_Pos"]
         .rank(method="first")
