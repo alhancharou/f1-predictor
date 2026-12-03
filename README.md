@@ -62,7 +62,7 @@ f1-predictor/
 Clone the repository and install dependencies (tested on Python 3.12):
 
 ```bash
-git clone [https://github.com/alhancharou/f1-predictor.git](https://github.com/alhancharou/f1-predictor.git)
+git clone https://github.com/alhancharou/f1-predictor.git
 cd f1-predictor
 pip install -r requirements.txt
 ```
